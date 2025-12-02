@@ -117,8 +117,11 @@ def write_to_influx(parsed, cfg):
     points = []
 
     for dev in parsed["result"]:
-        dev_id = dev["id"]
-        meas = dev["measurements"]
+        dev_id = dev.get("id") or dev.get("podUid")
+        if not dev_id:
+            log_syslog(f"Device missing ID field: {dev}", syslog.LOG_WARNING)
+            continue
+        meas = dev.get("measurements", {})
 
         timestamp = int(time.time() * 1e9)
         entry = {
