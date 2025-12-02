@@ -1,0 +1,19 @@
+# Ignore real config and runtime cache
+config.json
+cache.json
+
+# Ignore archived JSON data (user‑generated, not source)
+sensibo_archive/
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Systemd unit installation paths should not be committed
+*.service
+*.timer
+
+# Editor / OS clutter
+*.swp
+*.swo
+.DS_Store

@@ -1,0 +1,11 @@
+{
+  "_note": "This is the sample configuration file. Copy it to config.json and fill in your real credentials.",
+  "_sensibo_api_key_info": "Get your API key from https://home.sensibo.com/me/api",
+  "_influx_info": "InfluxDB v2 credentials come from InfluxDB UI under Load Data > API Tokens, plus org/bucket settings.",
+
+  "sensibo_api_key": "EXAMPLE_SENSIBO_API_KEY_ABC123456789",
+  "influx_url": "http://localhost:8086",
+  "influx_org": "example_org",
+  "influx_bucket": "example_bucket",
+  "influx_token": "EXAMPLE_INFLUX_TOKEN_ABC123456789"
+}
